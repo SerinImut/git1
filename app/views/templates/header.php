@@ -38,7 +38,7 @@
             border: 1px solid rgba(255, 255, 255, 0.4);
         }
         .bento-card {
-            background-color: #ffffff;
+            background-color: #0000FF;
             border-radius: 0.5rem;
             border: 1px solid rgba(226, 232, 240, 0.9);
             box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 8px 24px rgba(16, 24, 40, 0.08);
